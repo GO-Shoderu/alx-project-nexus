@@ -53,4 +53,25 @@ The ProDev Backend Engineering program emphasizes building real-world backend sy
 - Scheduling background jobs (e.g., hourly/daily tasks)
 - Using message brokers (RabbitMQ) to process jobs reliably
 
+## Important Backend Development Concepts
+### Database Design
+- Normalization and structuring data to reduce redundancy
+- Designing schemas that support efficient queries
+- Using indexes and constraints to enforce integrity and performance
+
+### Asynchronous Programming
+- Why background processing matters for user experience and scalability
+- Handling tasks such as email sending, analytics, and scheduled jobs
+
+### Caching Strategies
+- Using caching to reduce database load and speed up repeated queries
+- Cache invalidation strategies (signals, TTLs, and selective clearing)
+- Understanding trade-offs: freshness vs performance
+
+### API Security Fundamentals
+- JWT-based authentication for stateless APIs
+- Object-level permissions to ensure users can only access their own data
+- Rate limiting / throttling to reduce abuse
+- Input validation and safe error handling
+
 
