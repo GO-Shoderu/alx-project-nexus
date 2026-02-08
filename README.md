@@ -74,4 +74,21 @@ The ProDev Backend Engineering program emphasizes building real-world backend sy
 - Rate limiting / throttling to reduce abuse
 - Input validation and safe error handling
 
+## Challenges Faced & Solutions Implemented
+### Authentication & Authorization
+**Challenge:** Protecting endpoints and restricting user access to only their own resources.  
+**Solution:** Implemented JWT authentication and applied permission classes + object-level checks.
+
+### Query Performance
+**Challenge:** Slow endpoints when listing large datasets.  
+**Solution:** Added pagination, proper indexing, and optimized ORM queries using `select_related()` / `prefetch_related()` where appropriate.
+
+### Environment Consistency
+**Challenge:** Differences between local development and production setup.  
+**Solution:** Used Docker to standardize environments and `.env` variables to manage secrets/configuration.
+
+### Collaboration & Maintainability
+**Challenge:** Keeping project work understandable and easy to extend.  
+**Solution:** Improved repo structure, wrote documentation, and used clear Git commit messages.
+
 
