@@ -91,4 +91,12 @@ The ProDev Backend Engineering program emphasizes building real-world backend sy
 **Challenge:** Keeping project work understandable and easy to extend.  
 **Solution:** Improved repo structure, wrote documentation, and used clear Git commit messages.
 
+## Best Practices & Personal Takeaways
+- Start with a clear API contract and document early (Swagger/OpenAPI helps a lot).
+- Keep code modular: split apps by domain (auth, catalog, orders, etc.).
+- Protect data with permissions and object-level authorization.
+- Optimize database access early using indexes and query inspection.
+- Use Docker + CI/CD to reduce deployment surprises and increase reliability.
+- Build with frontend integration in mind: consistent responses, clear errors, and stable endpoints.
+
 
